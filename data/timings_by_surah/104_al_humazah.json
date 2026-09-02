@@ -1,0 +1,249 @@
+{
+  "surah_number": 104,
+  "name_ar": "الهمزة",
+  "name_en": "Al-Humazah",
+  "total_ayahs": 9,
+  "total_duration_ms": 94138,
+  "total_events": 20,
+  "ayahs": [
+    {
+      "verse_key": "104:1",
+      "surah_number": 104,
+      "ayah_number": 1,
+      "duration_ms": 10086,
+      "formatted_duration": "00:00:10.086",
+      "total_events": 2,
+      "text_uthmani": "وَيۡلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 5278,
+          "duration_ms": 5278
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 5278,
+          "end_ms": 10086,
+          "duration_ms": 4808
+        }
+      ]
+    },
+    {
+      "verse_key": "104:2",
+      "surah_number": 104,
+      "ayah_number": 2,
+      "duration_ms": 11195,
+      "formatted_duration": "00:00:11.195",
+      "total_events": 2,
+      "text_uthmani": "ٱلَّذِي جَمَعَ مَالً ا وَعَدَّدَهُۥ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 5866,
+          "duration_ms": 5866
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 5866,
+          "end_ms": 11195,
+          "duration_ms": 5329
+        }
+      ]
+    },
+    {
+      "verse_key": "104:3",
+      "surah_number": 104,
+      "ayah_number": 3,
+      "duration_ms": 12236,
+      "formatted_duration": "00:00:12.236",
+      "total_events": 2,
+      "text_uthmani": "يَحۡسَبُ أَنَّ مَالَهُۥٓ أَخۡلَدَهُۥ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 6411,
+          "duration_ms": 6411
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 6411,
+          "end_ms": 12236,
+          "duration_ms": 5825
+        }
+      ]
+    },
+    {
+      "verse_key": "104:4",
+      "surah_number": 104,
+      "ayah_number": 4,
+      "duration_ms": 13259,
+      "formatted_duration": "00:00:13.259",
+      "total_events": 4,
+      "text_uthmani": "كَلَّاۖ لَيُنۢبَذَنَّ فِي ٱلۡحُطَمَةِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 1408,
+          "duration_ms": 1408
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 1408,
+          "end_ms": 2685,
+          "duration_ms": 1277
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 2685,
+          "end_ms": 8240,
+          "duration_ms": 5555
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 8240,
+          "end_ms": 13259,
+          "duration_ms": 5019
+        }
+      ]
+    },
+    {
+      "verse_key": "104:5",
+      "surah_number": 104,
+      "ayah_number": 5,
+      "duration_ms": 10644,
+      "formatted_duration": "00:00:10.644",
+      "total_events": 2,
+      "text_uthmani": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡحُطَمَةُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 5575,
+          "duration_ms": 5575
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 5575,
+          "end_ms": 10644,
+          "duration_ms": 5069
+        }
+      ]
+    },
+    {
+      "verse_key": "104:6",
+      "surah_number": 104,
+      "ayah_number": 6,
+      "duration_ms": 7887,
+      "formatted_duration": "00:00:07.887",
+      "total_events": 2,
+      "text_uthmani": "نَارُ ٱللَّهِ ٱلۡمُوقَدَةُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4124,
+          "duration_ms": 4124
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4124,
+          "end_ms": 7887,
+          "duration_ms": 3763
+        }
+      ]
+    },
+    {
+      "verse_key": "104:7",
+      "surah_number": 104,
+      "ayah_number": 7,
+      "duration_ms": 10594,
+      "formatted_duration": "00:00:10.594",
+      "total_events": 2,
+      "text_uthmani": "ٱلَّتِي تَطَّلِعُ عَلَى ٱلۡأَفۡـِٔدَةِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 5551,
+          "duration_ms": 5551
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 5551,
+          "end_ms": 10594,
+          "duration_ms": 5043
+        }
+      ]
+    },
+    {
+      "verse_key": "104:8",
+      "surah_number": 104,
+      "ayah_number": 8,
+      "duration_ms": 11097,
+      "formatted_duration": "00:00:11.097",
+      "total_events": 2,
+      "text_uthmani": "إِنَّهَا عَلَيۡهِم مُّؤۡصَدَةٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 5819,
+          "duration_ms": 5819
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 5819,
+          "end_ms": 11097,
+          "duration_ms": 5278
+        }
+      ]
+    },
+    {
+      "verse_key": "104:9",
+      "surah_number": 104,
+      "ayah_number": 9,
+      "duration_ms": 7140,
+      "formatted_duration": "00:00:07.140",
+      "total_events": 2,
+      "text_uthmani": "فِي عَمَدٍ مُّمَدَّدَةِۭ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 3718,
+          "duration_ms": 3718
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 3718,
+          "end_ms": 7140,
+          "duration_ms": 3422
+        }
+      ]
+    }
+  ]
+}

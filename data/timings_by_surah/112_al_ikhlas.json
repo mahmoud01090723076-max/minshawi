@@ -1,0 +1,110 @@
+{
+  "surah_number": 112,
+  "name_ar": "الإخلاص",
+  "name_en": "Al-Ikhlas",
+  "total_ayahs": 4,
+  "total_duration_ms": 25741,
+  "total_events": 8,
+  "ayahs": [
+    {
+      "verse_key": "112:1",
+      "surah_number": 112,
+      "ayah_number": 1,
+      "duration_ms": 6272,
+      "formatted_duration": "00:00:06.272",
+      "total_events": 2,
+      "text_uthmani": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 3268,
+          "duration_ms": 3268
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 3268,
+          "end_ms": 6272,
+          "duration_ms": 3004
+        }
+      ]
+    },
+    {
+      "verse_key": "112:2",
+      "surah_number": 112,
+      "ayah_number": 2,
+      "duration_ms": 4999,
+      "formatted_duration": "00:00:04.999",
+      "total_events": 2,
+      "text_uthmani": "ٱللَّهُ ٱلصَّمَدُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 2596,
+          "duration_ms": 2596
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 2596,
+          "end_ms": 4999,
+          "duration_ms": 2403
+        }
+      ]
+    },
+    {
+      "verse_key": "112:3",
+      "surah_number": 112,
+      "ayah_number": 3,
+      "duration_ms": 6428,
+      "formatted_duration": "00:00:06.428",
+      "total_events": 2,
+      "text_uthmani": "لَمۡيَلِدۡ وَلَمۡيُولَدۡ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 3346,
+          "duration_ms": 3346
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 3346,
+          "end_ms": 6428,
+          "duration_ms": 3082
+        }
+      ]
+    },
+    {
+      "verse_key": "112:4",
+      "surah_number": 112,
+      "ayah_number": 4,
+      "duration_ms": 8042,
+      "formatted_duration": "00:00:08.042",
+      "total_events": 2,
+      "text_uthmani": "وَلَمۡيَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4202,
+          "duration_ms": 4202
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4202,
+          "end_ms": 8042,
+          "duration_ms": 3840
+        }
+      ]
+    }
+  ]
+}

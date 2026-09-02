@@ -1,0 +1,1364 @@
+{
+  "surah_number": 31,
+  "name_ar": "لقمان",
+  "name_en": "Luqman",
+  "total_ayahs": 34,
+  "total_duration_ms": 1184793,
+  "total_events": 140,
+  "ayahs": [
+    {
+      "verse_key": "31:1",
+      "surah_number": 31,
+      "ayah_number": 1,
+      "duration_ms": 14154,
+      "formatted_duration": "00:00:14.154",
+      "total_events": 2,
+      "text_uthmani": "الٓمٓ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 7441,
+          "duration_ms": 7441
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 7441,
+          "end_ms": 14154,
+          "duration_ms": 6713
+        }
+      ]
+    },
+    {
+      "verse_key": "31:2",
+      "surah_number": 31,
+      "ayah_number": 2,
+      "duration_ms": 8523,
+      "formatted_duration": "00:00:08.523",
+      "total_events": 2,
+      "text_uthmani": "تِلۡكَ ءَايَٰتُ ٱلۡكِتَٰبِ ٱلۡحَكِيمِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4448,
+          "duration_ms": 4448
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4448,
+          "end_ms": 8523,
+          "duration_ms": 4075
+        }
+      ]
+    },
+    {
+      "verse_key": "31:3",
+      "surah_number": 31,
+      "ayah_number": 3,
+      "duration_ms": 9057,
+      "formatted_duration": "00:00:09.057",
+      "total_events": 2,
+      "text_uthmani": "هُدًى وَرَحۡمَةً لِّلۡمُحۡسِنِينَ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4747,
+          "duration_ms": 4747
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4747,
+          "end_ms": 9057,
+          "duration_ms": 4310
+        }
+      ]
+    },
+    {
+      "verse_key": "31:4",
+      "surah_number": 31,
+      "ayah_number": 4,
+      "duration_ms": 21059,
+      "formatted_duration": "00:00:21.059",
+      "total_events": 2,
+      "text_uthmani": "ٱلَّذِينَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡيُوقِنُونَ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 11079,
+          "duration_ms": 11079
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 11079,
+          "end_ms": 21059,
+          "duration_ms": 9980
+        }
+      ]
+    },
+    {
+      "verse_key": "31:5",
+      "surah_number": 31,
+      "ayah_number": 5,
+      "duration_ms": 20634,
+      "formatted_duration": "00:00:20.634",
+      "total_events": 2,
+      "text_uthmani": "أُوْلَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمۡۖ وَأُوْلَٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 10863,
+          "duration_ms": 10863
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 10863,
+          "end_ms": 20634,
+          "duration_ms": 9771
+        }
+      ]
+    },
+    {
+      "verse_key": "31:6",
+      "surah_number": 31,
+      "ayah_number": 6,
+      "duration_ms": 40857,
+      "formatted_duration": "00:00:40.857",
+      "total_events": 4,
+      "text_uthmani": "وَمِنَ ٱلنَّاسِ مَنيَشۡتَرِي لَهۡوَ ٱلۡحَدِيثِ لِيُضِلَّ عَن سَبِيلِ ٱللَّهِ بِغَيۡرِ عِلۡمٍ وَيَتَّخِذَهَا هُزُوًاۚ أُوْلَٰٓئِكَ لَهُمۡ عَذَابٌ مُّهِينٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 14554,
+          "duration_ms": 14554
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 14554,
+          "end_ms": 27570,
+          "duration_ms": 13016
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 27570,
+          "end_ms": 34542,
+          "duration_ms": 6972
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 34542,
+          "end_ms": 40857,
+          "duration_ms": 6315
+        }
+      ]
+    },
+    {
+      "verse_key": "31:7",
+      "surah_number": 31,
+      "ayah_number": 7,
+      "duration_ms": 37154,
+      "formatted_duration": "00:00:37.154",
+      "total_events": 4,
+      "text_uthmani": "وَإِذَا تُتۡلَىٰ عَلَيۡهِ ءَايَٰتُنَا وَلَّىٰ مُسۡتَكۡبِرً ا كَأَن لَّمۡيَسۡمَعۡهَا كَأَنَّ فِيٓ أُذُنَيۡهِ وَقۡرً اۖ فَبَشِّرۡهُ بِعَذَابٍ أَلِيمٍ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 14563,
+          "duration_ms": 14563
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 14563,
+          "end_ms": 27592,
+          "duration_ms": 13029
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 27592,
+          "end_ms": 32603,
+          "duration_ms": 5011
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 32603,
+          "end_ms": 37154,
+          "duration_ms": 4551
+        }
+      ]
+    },
+    {
+      "verse_key": "31:8",
+      "surah_number": 31,
+      "ayah_number": 8,
+      "duration_ms": 20187,
+      "formatted_duration": "00:00:20.187",
+      "total_events": 2,
+      "text_uthmani": "إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّٰلِحَٰتِ لَهُمۡ جَنَّٰتُ ٱلنَّعِيمِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 10625,
+          "duration_ms": 10625
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 10625,
+          "end_ms": 20187,
+          "duration_ms": 9562
+        }
+      ]
+    },
+    {
+      "verse_key": "31:9",
+      "surah_number": 31,
+      "ayah_number": 9,
+      "duration_ms": 16878,
+      "formatted_duration": "00:00:16.878",
+      "total_events": 4,
+      "text_uthmani": "خَٰلِدِينَ فِيهَاۖ وَعۡدَ ٱللَّهِ حَقًّ اۚ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4957,
+          "duration_ms": 4957
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4957,
+          "end_ms": 9403,
+          "duration_ms": 4446
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 9403,
+          "end_ms": 13304,
+          "duration_ms": 3901
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 13304,
+          "end_ms": 16878,
+          "duration_ms": 3574
+        }
+      ]
+    },
+    {
+      "verse_key": "31:10",
+      "surah_number": 31,
+      "ayah_number": 10,
+      "duration_ms": 65506,
+      "formatted_duration": "00:01:05.506",
+      "total_events": 6,
+      "text_uthmani": "خَلَقَ ٱلسَّمَٰوَٰتِ بِغَيۡرِ عَمَدٍ تَرَوۡنَهَاۖ وَأَلۡقَىٰ فِي ٱلۡأَرۡضِ رَوَٰسِيَ أَن تَمِيدَ بِكُمۡ وَبَثَّ فِيهَا مِن كُلِّ دَآبَّةٍۚ وَأَنزَلۡنَا مِنَ ٱلسَّمَآءِ مَآءً فَأَنۢبَتۡنَا فِيهَا مِن كُلِّ زَوۡجٍ كَرِيمٍ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 6150,
+          "duration_ms": 6150
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 6150,
+          "end_ms": 11663,
+          "duration_ms": 5513
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 11663,
+          "end_ms": 24899,
+          "duration_ms": 13236
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 24899,
+          "end_ms": 36720,
+          "duration_ms": 11821
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 36720,
+          "end_ms": 51884,
+          "duration_ms": 15164
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 51884,
+          "end_ms": 65506,
+          "duration_ms": 13622
+        }
+      ]
+    },
+    {
+      "verse_key": "31:11",
+      "surah_number": 31,
+      "ayah_number": 11,
+      "duration_ms": 27553,
+      "formatted_duration": "00:00:27.553",
+      "total_events": 4,
+      "text_uthmani": "هَٰذَا خَلۡقُ ٱللَّهِ فَأَرُونِي مَاذَا خَلَقَ ٱلَّذِينَ مِن دُونِهِۦۚ بَلِ ٱلظَّٰلِمُونَ فِي ضَلَٰلٍ مُّبِينٍ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 8327,
+          "duration_ms": 8327
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 8327,
+          "end_ms": 15789,
+          "duration_ms": 7462
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 15789,
+          "end_ms": 21980,
+          "duration_ms": 6191
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 21980,
+          "end_ms": 27553,
+          "duration_ms": 5573
+        }
+      ]
+    },
+    {
+      "verse_key": "31:12",
+      "surah_number": 31,
+      "ayah_number": 12,
+      "duration_ms": 38993,
+      "formatted_duration": "00:00:38.993",
+      "total_events": 6,
+      "text_uthmani": "وَلَقَدۡ ءَاتَيۡنَا لُقۡمَٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَنيَشۡكُرۡ فَإِنَّمَايَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 6821,
+          "duration_ms": 6821
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 6821,
+          "end_ms": 12935,
+          "duration_ms": 6114
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 12935,
+          "end_ms": 19156,
+          "duration_ms": 6221
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 19156,
+          "end_ms": 24708,
+          "duration_ms": 5552
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 24708,
+          "end_ms": 32217,
+          "duration_ms": 7509
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 32217,
+          "end_ms": 38993,
+          "duration_ms": 6776
+        }
+      ]
+    },
+    {
+      "verse_key": "31:13",
+      "surah_number": 31,
+      "ayah_number": 13,
+      "duration_ms": 27607,
+      "formatted_duration": "00:00:27.607",
+      "total_events": 4,
+      "text_uthmani": "وَإِذۡ قَالَ لُقۡمَٰنُ لِٱبۡنِهِۦ وَهُوَيَعِظُهُۥيَٰبُنَيَّ لَا تُشۡرِكۡ بِٱللَّهِۖ إِنَّ ٱلشِّرۡكَ لَظُلۡمٌ عَظِيمٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 9099,
+          "duration_ms": 9099
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 9099,
+          "end_ms": 17242,
+          "duration_ms": 8143
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 17242,
+          "end_ms": 22689,
+          "duration_ms": 5447
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 22689,
+          "end_ms": 27607,
+          "duration_ms": 4918
+        }
+      ]
+    },
+    {
+      "verse_key": "31:14",
+      "surah_number": 31,
+      "ayah_number": 14,
+      "duration_ms": 44859,
+      "formatted_duration": "00:00:44.859",
+      "total_events": 4,
+      "text_uthmani": "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ حَمَلَتۡهُ أُمُّهُۥ وَهۡنًا عَلَىٰ وَهۡنٍ وَفِصَٰلُهُۥ فِي عَامَيۡنِ أَنِ ٱشۡكُرۡ لِي وَلِوَٰلِدَيۡكَ إِلَيَّ ٱلۡمَصِيرُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 13958,
+          "duration_ms": 13958
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 13958,
+          "end_ms": 26444,
+          "duration_ms": 12486
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 26444,
+          "end_ms": 36133,
+          "duration_ms": 9689
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 36133,
+          "end_ms": 44859,
+          "duration_ms": 8726
+        }
+      ]
+    },
+    {
+      "verse_key": "31:15",
+      "surah_number": 31,
+      "ayah_number": 15,
+      "duration_ms": 60915,
+      "formatted_duration": "00:01:00.915",
+      "total_events": 8,
+      "text_uthmani": "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشۡرِكَ بِي مَا لَيۡسَ لَكَ بِهِۦ عِلۡمٌ فَلَا تُطِعۡهُمَاۖ وَصَاحِبۡهُمَا فِي ٱلدُّنۡيَا مَعۡرُوفً اۖ وَٱتَّبِعۡ سَبِيلَ مَنۡ أَنَابَ إِلَيَّۚ ثُمَّ إِلَيَّ مَرۡجِعُكُمۡ فَأُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 12407,
+          "duration_ms": 12407
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 12407,
+          "end_ms": 23510,
+          "duration_ms": 11103
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 23510,
+          "end_ms": 28795,
+          "duration_ms": 5285
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 28795,
+          "end_ms": 33511,
+          "duration_ms": 4716
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 33511,
+          "end_ms": 37954,
+          "duration_ms": 4443
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 37954,
+          "end_ms": 41923,
+          "duration_ms": 3969
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 4,
+          "start_ms": 41923,
+          "end_ms": 51916,
+          "duration_ms": 9993
+        },
+        {
+          "speaker": "student",
+          "segment_index": 4,
+          "start_ms": 51916,
+          "end_ms": 60915,
+          "duration_ms": 8999
+        }
+      ]
+    },
+    {
+      "verse_key": "31:16",
+      "surah_number": 31,
+      "ayah_number": 16,
+      "duration_ms": 43937,
+      "formatted_duration": "00:00:43.937",
+      "total_events": 4,
+      "text_uthmani": "يَٰبُنَيَّ إِنَّهَآ إِن تَكُ مِثۡقَالَ حَبَّةٍ مِّنۡ خَرۡدَلٍ فَتَكُن فِي صَخۡرَةٍ أَوۡ فِي ٱلسَّمَٰوَٰتِ أَوۡ فِي ٱلۡأَرۡضِيَأۡتِ بِهَا ٱللَّهُۚ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 18044,
+          "duration_ms": 18044
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 18044,
+          "end_ms": 34178,
+          "duration_ms": 16134
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 34178,
+          "end_ms": 39304,
+          "duration_ms": 5126
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 39304,
+          "end_ms": 43937,
+          "duration_ms": 4633
+        }
+      ]
+    },
+    {
+      "verse_key": "31:17",
+      "surah_number": 31,
+      "ayah_number": 17,
+      "duration_ms": 32696,
+      "formatted_duration": "00:00:32.696",
+      "total_events": 4,
+      "text_uthmani": "يَٰبُنَيَّ أَقِمِ ٱلصَّلَوٰةَ وَأۡمُرۡ بِٱلۡمَعۡرُوفِ وَٱنۡهَ عَنِ ٱلۡمُنكَرِ وَٱصۡبِرۡ عَلَىٰ مَآ أَصَابَكَۖ إِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 11838,
+          "duration_ms": 11838
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 11838,
+          "end_ms": 22434,
+          "duration_ms": 10596
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 22434,
+          "end_ms": 27828,
+          "duration_ms": 5394
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 27828,
+          "end_ms": 32696,
+          "duration_ms": 4868
+        }
+      ]
+    },
+    {
+      "verse_key": "31:18",
+      "surah_number": 31,
+      "ayah_number": 18,
+      "duration_ms": 29034,
+      "formatted_duration": "00:00:29.034",
+      "total_events": 4,
+      "text_uthmani": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَايُحِبُّ كُلَّ مُخۡتَالٍ فَخُورٍ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 7723,
+          "duration_ms": 7723
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 7723,
+          "end_ms": 14638,
+          "duration_ms": 6915
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 14638,
+          "end_ms": 22209,
+          "duration_ms": 7571
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 22209,
+          "end_ms": 29034,
+          "duration_ms": 6825
+        }
+      ]
+    },
+    {
+      "verse_key": "31:19",
+      "surah_number": 31,
+      "ayah_number": 19,
+      "duration_ms": 22708,
+      "formatted_duration": "00:00:22.708",
+      "total_events": 4,
+      "text_uthmani": "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 5125,
+          "duration_ms": 5125
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 5125,
+          "end_ms": 9724,
+          "duration_ms": 4599
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 9724,
+          "end_ms": 16545,
+          "duration_ms": 6821
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 16545,
+          "end_ms": 22708,
+          "duration_ms": 6163
+        }
+      ]
+    },
+    {
+      "verse_key": "31:20",
+      "surah_number": 31,
+      "ayah_number": 20,
+      "duration_ms": 54994,
+      "formatted_duration": "00:00:54.994",
+      "total_events": 4,
+      "text_uthmani": "أَلَمۡ تَرَوۡاْ أَنَّ ٱللَّهَ سَخَّرَ لَكُم مَّا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ وَأَسۡبَغَ عَلَيۡكُمۡ نِعَمَهُۥ ظَٰهِرَةً وَبَاطِنَةًۗ وَمِنَ ٱلنَّاسِ مَنيُجَٰدِلُ فِي ٱللَّهِ بِغَيۡرِ عِلۡمٍ وَلَا هُدًى وَلَا كِتَٰبٍ مُّنِيرٍ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 15539,
+          "duration_ms": 15539
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 15539,
+          "end_ms": 29440,
+          "duration_ms": 13901
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 29440,
+          "end_ms": 42903,
+          "duration_ms": 13463
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 42903,
+          "end_ms": 54994,
+          "duration_ms": 12091
+        }
+      ]
+    },
+    {
+      "verse_key": "31:21",
+      "surah_number": 31,
+      "ayah_number": 21,
+      "duration_ms": 42347,
+      "formatted_duration": "00:00:42.347",
+      "total_events": 4,
+      "text_uthmani": "وَإِذَا قِيلَ لَهُمُ ٱتَّبِعُواْ مَآ أَنزَلَ ٱللَّهُ قَالُواْ بَلۡ نَتَّبِعُ مَا وَجَدۡنَا عَلَيۡهِ ءَابَآءَنَآۚ أَوَلَوۡ كَانَ ٱلشَّيۡطَٰنُيَدۡعُوهُمۡ إِلَىٰ عَذَابِ ٱلسَّعِيرِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 14331,
+          "duration_ms": 14331
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 14331,
+          "end_ms": 27148,
+          "duration_ms": 12817
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 27148,
+          "end_ms": 35128,
+          "duration_ms": 7980
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 35128,
+          "end_ms": 42347,
+          "duration_ms": 7219
+        }
+      ]
+    },
+    {
+      "verse_key": "31:22",
+      "surah_number": 31,
+      "ayah_number": 22,
+      "duration_ms": 31465,
+      "formatted_duration": "00:00:31.465",
+      "total_events": 4,
+      "text_uthmani": "۞وَمَنيُسۡلِمۡ وَجۡهَهُۥٓ إِلَى ٱللَّهِ وَهُوَ مُحۡسِنٌ فَقَدِ ٱسۡتَمۡسَكَ بِٱلۡعُرۡوَةِ ٱلۡوُثۡقَىٰۗ وَإِلَى ٱللَّهِ عَٰقِبَةُ ٱلۡأُمُورِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 11803,
+          "duration_ms": 11803
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 11803,
+          "end_ms": 22364,
+          "duration_ms": 10561
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 22364,
+          "end_ms": 27136,
+          "duration_ms": 4772
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 27136,
+          "end_ms": 31465,
+          "duration_ms": 4329
+        }
+      ]
+    },
+    {
+      "verse_key": "31:23",
+      "surah_number": 31,
+      "ayah_number": 23,
+      "duration_ms": 35378,
+      "formatted_duration": "00:00:35.378",
+      "total_events": 6,
+      "text_uthmani": "وَمَن كَفَرَ فَلَايَحۡزُنكَ كُفۡرُهُۥٓۚ إِلَيۡنَا مَرۡجِعُهُمۡ فَنُنَبِّئُهُم بِمَا عَمِلُوٓاْۚ إِنَّ ٱللَّهَ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4850,
+          "duration_ms": 4850
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4850,
+          "end_ms": 9204,
+          "duration_ms": 4354
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 9204,
+          "end_ms": 16042,
+          "duration_ms": 6838
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 16042,
+          "end_ms": 22145,
+          "duration_ms": 6103
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 22145,
+          "end_ms": 29091,
+          "duration_ms": 6946
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 29091,
+          "end_ms": 35378,
+          "duration_ms": 6287
+        }
+      ]
+    },
+    {
+      "verse_key": "31:24",
+      "surah_number": 31,
+      "ayah_number": 24,
+      "duration_ms": 17409,
+      "formatted_duration": "00:00:17.409",
+      "total_events": 2,
+      "text_uthmani": "نُمَتِّعُهُمۡ قَلِيلً ا ثُمَّ نَضۡطَرُّهُمۡ إِلَىٰ عَذَابٍ غَلِيظٍ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 9153,
+          "duration_ms": 9153
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 9153,
+          "end_ms": 17409,
+          "duration_ms": 8256
+        }
+      ]
+    },
+    {
+      "verse_key": "31:25",
+      "surah_number": 31,
+      "ayah_number": 25,
+      "duration_ms": 32393,
+      "formatted_duration": "00:00:32.393",
+      "total_events": 6,
+      "text_uthmani": "وَلَئِن سَأَلۡتَهُم مَّنۡ خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ لَيَقُولُنَّ ٱللَّهُۚ قُلِ ٱلۡحَمۡدُ لِلَّهِۚ بَلۡ أَكۡثَرُهُمۡ لَايَعۡلَمُونَ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 9643,
+          "duration_ms": 9643
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 9643,
+          "end_ms": 18275,
+          "duration_ms": 8632
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 18275,
+          "end_ms": 21189,
+          "duration_ms": 2914
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 21189,
+          "end_ms": 23793,
+          "duration_ms": 2604
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 23793,
+          "end_ms": 28295,
+          "duration_ms": 4502
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 28295,
+          "end_ms": 32393,
+          "duration_ms": 4098
+        }
+      ]
+    },
+    {
+      "verse_key": "31:26",
+      "surah_number": 31,
+      "ayah_number": 26,
+      "duration_ms": 19226,
+      "formatted_duration": "00:00:19.226",
+      "total_events": 4,
+      "text_uthmani": "لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ إِنَّ ٱللَّهَ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 4307,
+          "duration_ms": 4307
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 4307,
+          "end_ms": 8177,
+          "duration_ms": 3870
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 8177,
+          "end_ms": 13979,
+          "duration_ms": 5802
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 13979,
+          "end_ms": 19226,
+          "duration_ms": 5247
+        }
+      ]
+    },
+    {
+      "verse_key": "31:27",
+      "surah_number": 31,
+      "ayah_number": 27,
+      "duration_ms": 41559,
+      "formatted_duration": "00:00:41.559",
+      "total_events": 4,
+      "text_uthmani": "وَلَوۡ أَنَّمَا فِي ٱلۡأَرۡضِ مِن شَجَرَةٍ أَقۡلَٰمٌ وَٱلۡبَحۡرُيَمُدُّهُۥ مِنۢ بَعۡدِهِۦ سَبۡعَةُ أَبۡحُرٍ مَّا نَفِدَتۡ كَلِمَٰتُ ٱللَّهِۚ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 16747,
+          "duration_ms": 16747
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 16747,
+          "end_ms": 31725,
+          "duration_ms": 14978
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 31725,
+          "end_ms": 36893,
+          "duration_ms": 5168
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 36893,
+          "end_ms": 41559,
+          "duration_ms": 4666
+        }
+      ]
+    },
+    {
+      "verse_key": "31:28",
+      "surah_number": 31,
+      "ayah_number": 28,
+      "duration_ms": 23592,
+      "formatted_duration": "00:00:23.592",
+      "total_events": 4,
+      "text_uthmani": "مَّا خَلۡقُكُمۡ وَلَا بَعۡثُكُمۡ إِلَّا كَنَفۡسٍ وَٰحِدَةٍۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٌ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 6749,
+          "duration_ms": 6749
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 6749,
+          "end_ms": 12798,
+          "duration_ms": 6049
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 12798,
+          "end_ms": 18461,
+          "duration_ms": 5663
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 18461,
+          "end_ms": 23592,
+          "duration_ms": 5131
+        }
+      ]
+    },
+    {
+      "verse_key": "31:29",
+      "surah_number": 31,
+      "ayah_number": 29,
+      "duration_ms": 58929,
+      "formatted_duration": "00:00:58.929",
+      "total_events": 4,
+      "text_uthmani": "أَلَمۡ تَرَ أَنَّ ٱللَّهَيُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِ وَسَخَّرَ ٱلشَّمۡسَ وَٱلۡقَمَرَۖ كُلٌّيَجۡرِيٓ إِلَىٰٓ أَجَلٍ مُّسَمًّى وَأَنَّ ٱللَّهَ بِمَا تَعۡمَلُونَ خَبِيرٌ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 13225,
+          "duration_ms": 13225
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 13225,
+          "end_ms": 25056,
+          "duration_ms": 11831
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 25056,
+          "end_ms": 42913,
+          "duration_ms": 17857
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 42913,
+          "end_ms": 58929,
+          "duration_ms": 16016
+        }
+      ]
+    },
+    {
+      "verse_key": "31:30",
+      "surah_number": 31,
+      "ayah_number": 30,
+      "duration_ms": 29677,
+      "formatted_duration": "00:00:29.677",
+      "total_events": 2,
+      "text_uthmani": "ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّ مَايَدۡعُونَ مِن دُونِهِ ٱلۡبَٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلۡعَلِيُّ ٱلۡكَبِيرُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 15622,
+          "duration_ms": 15622
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 15622,
+          "end_ms": 29677,
+          "duration_ms": 14055
+        }
+      ]
+    },
+    {
+      "verse_key": "31:31",
+      "surah_number": 31,
+      "ayah_number": 31,
+      "duration_ms": 36052,
+      "formatted_duration": "00:00:36.052",
+      "total_events": 4,
+      "text_uthmani": "أَلَمۡ تَرَ أَنَّ ٱلۡفُلۡكَ تَجۡرِي فِي ٱلۡبَحۡرِ بِنِعۡمَتِ ٱللَّهِ لِيُرِيَكُم مِّنۡ ءَايَٰتِهِۦٓۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 10387,
+          "duration_ms": 10387
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 10387,
+          "end_ms": 19683,
+          "duration_ms": 9296
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 19683,
+          "end_ms": 28290,
+          "duration_ms": 8607
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 28290,
+          "end_ms": 36052,
+          "duration_ms": 7762
+        }
+      ]
+    },
+    {
+      "verse_key": "31:32",
+      "surah_number": 31,
+      "ayah_number": 32,
+      "duration_ms": 48338,
+      "formatted_duration": "00:00:48.338",
+      "total_events": 4,
+      "text_uthmani": "وَإِذَا غَشِيَهُم مَّوۡجٌ كَٱلظُّلَلِ دَعَوُاْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ فَلَمَّا نَجَّىٰهُمۡ إِلَى ٱلۡبَرِّ فَمِنۡهُم مُّقۡتَصِدٌۚ وَمَايَجۡحَدُ بِـَٔايَٰتِنَآ إِلَّا كُلُّ خَتَّارٍ كَفُورٍ‏",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 15631,
+          "duration_ms": 15631
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 15631,
+          "end_ms": 29609,
+          "duration_ms": 13978
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 29609,
+          "end_ms": 39459,
+          "duration_ms": 9850
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 39459,
+          "end_ms": 48338,
+          "duration_ms": 8879
+        }
+      ]
+    },
+    {
+      "verse_key": "31:33",
+      "surah_number": 31,
+      "ayah_number": 33,
+      "duration_ms": 77692,
+      "formatted_duration": "00:01:17.692",
+      "total_events": 8,
+      "text_uthmani": "يَٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُواْ رَبَّكُمۡ وَٱخۡشَوۡاْيَوۡمً ا لَّايَجۡزِي وَالِدٌ عَن وَلَدِهِۦ وَلَا مَوۡلُودٌ هُوَ جَازٍ عَن وَالِدِهِۦ شَيۡـًٔاۚ إِنَّ وَعۡدَ ٱللَّهِ حَقٌّۖ فَلَا تَغُرَّنَّكُمُ ٱلۡحَيَوٰةُ ٱلدُّنۡيَا وَلَايَغُرَّنَّكُم بِٱللَّهِ ٱلۡغَرُورُ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 11612,
+          "duration_ms": 11612
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 11612,
+          "end_ms": 22001,
+          "duration_ms": 10389
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 22001,
+          "end_ms": 35226,
+          "duration_ms": 13225
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 35226,
+          "end_ms": 47047,
+          "duration_ms": 11821
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 47047,
+          "end_ms": 51011,
+          "duration_ms": 3964
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 51011,
+          "end_ms": 54545,
+          "duration_ms": 3534
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 4,
+          "start_ms": 54545,
+          "end_ms": 66734,
+          "duration_ms": 12189
+        },
+        {
+          "speaker": "student",
+          "segment_index": 4,
+          "start_ms": 66734,
+          "end_ms": 77692,
+          "duration_ms": 10958
+        }
+      ]
+    },
+    {
+      "verse_key": "31:34",
+      "surah_number": 31,
+      "ayah_number": 34,
+      "duration_ms": 53431,
+      "formatted_duration": "00:00:53.431",
+      "total_events": 8,
+      "text_uthmani": "إِنَّ ٱللَّهَ عِندَهُۥ عِلۡمُ ٱلسَّاعَةِ وَيُنَزِّلُ ٱلۡغَيۡثَ وَيَعۡلَمُ مَا فِي ٱلۡأَرۡحَامِۖ وَمَا تَدۡرِي نَفۡسٌ مَّاذَا تَكۡسِبُ غَدً اۖ وَمَا تَدۡرِي نَفۡسُۢ بِأَيِّ أَرۡضٍ تَمُوتُۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرُۢ",
+      "events": [
+        {
+          "speaker": "teacher",
+          "segment_index": 1,
+          "start_ms": 0,
+          "end_ms": 10738,
+          "duration_ms": 10738
+        },
+        {
+          "speaker": "student",
+          "segment_index": 1,
+          "start_ms": 10738,
+          "end_ms": 20346,
+          "duration_ms": 9608
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 2,
+          "start_ms": 20346,
+          "end_ms": 26359,
+          "duration_ms": 6013
+        },
+        {
+          "speaker": "student",
+          "segment_index": 2,
+          "start_ms": 26359,
+          "end_ms": 31736,
+          "duration_ms": 5377
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 3,
+          "start_ms": 31736,
+          "end_ms": 38521,
+          "duration_ms": 6785
+        },
+        {
+          "speaker": "student",
+          "segment_index": 3,
+          "start_ms": 38521,
+          "end_ms": 44576,
+          "duration_ms": 6055
+        },
+        {
+          "speaker": "teacher",
+          "segment_index": 4,
+          "start_ms": 44576,
+          "end_ms": 49211,
+          "duration_ms": 4635
+        },
+        {
+          "speaker": "student",
+          "segment_index": 4,
+          "start_ms": 49211,
+          "end_ms": 53431,
+          "duration_ms": 4220
+        }
+      ]
+    }
+  ]
+}
