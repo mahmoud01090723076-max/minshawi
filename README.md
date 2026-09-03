@@ -45,6 +45,19 @@ Minshawy_Teacher_128kbps/
 - **قاعدة التسمية السداسية (`SSSAAA.mp3`):** ٣ خانات لرقم السورة يتبعها ٣ خانات لرقم الآية (`001001` إلى `114006`)، مما يتيح لأي تطبيق قرآني استدعاء تلاوة أي آية خوارزمياً بصيغة موحدة.
 - **المكتبة الصوتية الكاملة (3.02 GB):** مدمجة ومتاحة مباشرة في صلب المستودع بمجلد `Minshawy_Teacher_128kbps/` وتضم سائر الآيات الـ 6,236 كاملة وموسومة.
 
+### نمط الاستدعاء المباشر للمنصات (Direct Raw URLs)
+
+تستطيع التطبيقات والمنصات القرآنية استدعاء الآيات وبثها صوتياً، وجلب مصفوفة التوقيتات والأدوار مباشرة دون الحاجة لتنزيل كامل المستودع:
+
+- **رابط الآية الصوتي المباشر:**
+  `https://raw.githubusercontent.com/kamalyaser31/minshawi/main/Minshawy_Teacher_128kbps/{SSSAAA}.mp3`
+  - مثال (الفاتحة: 1): `https://raw.githubusercontent.com/kamalyaser31/minshawi/main/Minshawy_Teacher_128kbps/001001.mp3`
+  - مثال (آية الكرسي: 2:255): `https://raw.githubusercontent.com/kamalyaser31/minshawi/main/Minshawy_Teacher_128kbps/002255.mp3`
+
+- **رابط مصفوفة توقيتات السورة (JSON):**
+  `https://raw.githubusercontent.com/kamalyaser31/minshawi/main/data/timings_by_surah/{SSS}_{surah_slug}.json`
+  - مثال (توقيتات سورة الفاتحة): `https://raw.githubusercontent.com/kamalyaser31/minshawi/main/data/timings_by_surah/001_al_fatihah.json`
+
 ---
 
 ## هيكلية المستودع
@@ -52,11 +65,7 @@ Minshawy_Teacher_128kbps/
 ```text
 minshawi/
 ├── Minshawy_Teacher_128kbps/           # مكتبة المصحف الصوتي المدمج (6,236 ملف MP3)
-├── data/                               # حزمة البيانات المفتوحة والأصول القرآنية
-│   ├── assets/                         # الأصول والخطوط القرآنية المعتمدة
-│   │   ├── fonts/UthmanicHafs.ttf      # خط مجمع الملك فهد لطباعة المصحف الشريف
-│   │   ├── quran_pages.json            # فهرس ربط الآيات بصفحات المصحف الـ 604
-│   │   └── quran_uthmani.json          # النص القرآني المحقق بالرسم العثماني
+├── data/                               # حزمة البيانات المفتوحة
 │   ├── surahs.json                     # فهرس السور الـ 114 وأسماؤها
 │   ├── timings_by_surah/               # 114 ملف JSON منظم (ملف لكل سورة)
 │   │   ├── 001_al_fatihah.json
@@ -64,12 +73,8 @@ minshawi/
 │   │   └── ...
 │   ├── interleaved_mushaf_full.json    # ملف التوقيتات الموحد لكامل المصحف (7.28 MB)
 │   └── interleaved_mushaf.db           # قاعدة بيانات SQLite المركزية لكامل المصحف
-├── scripts/                            # المحركات البرمجية الأساسية
-│   ├── split_audio.py                  # محرك التقطيع التناسبي الموجه
-│   ├── merge_mushaf.py                 # محرك الدمج التناوبي للأدوار
-│   └── tag_audio.py                    # محرك وسم البيانات الوصفية الصوتية ID3v2
+├── scripts/                            # محركات المعالجة والهندسة الصوتية
 ├── منشورات إتقان/                      # المقال التوثيقي المعتمد
-├── requirements.txt                    # متطلبات التشغيل
 ├── CHANGELOG.md                        # سجل التغييرات التراكمي
 └── LICENSE                             # رخصة المصدر المفتوح (MIT)
 ```
@@ -124,31 +129,7 @@ minshawi/
 
 ---
 
-## التثبيت والاستخدام
-
-### 1. تثبيت المتطلبات
-```bash
-pip install -r requirements.txt
-```
-
-### 2. تشغيل محرك التقطيع التناسبي الموجه
-```bash
-python scripts/split_audio.py --sheikh-dir "outputs/sheikh VERSES" --child-dir "outputs/child VERSES"
-```
-
-### 3. دمج الآيات متناوبة (دور بدور)
-```bash
-python scripts/merge_mushaf.py
-```
-
-### 4. وسم ملفات MP3 بالبيانات الوصفية المعيارية
-```bash
-python scripts/tag_audio.py Minshawy_Teacher_128kbps
-```
-
----
-
-## المساهمة والتطوير
+## المساهمة والتدقيق
 
 المستودع متاح برخصة حرة مفتوحة المصدر لخدمة مشروعات القرآن الكريم والتقنيات الإسلامية. نرحب بمساهمات المطورين وتدقيقهم عبر بلاغات الخلل (Issues) وطلبات الدمج (Pull Requests).
 
